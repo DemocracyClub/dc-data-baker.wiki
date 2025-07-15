@@ -16,7 +16,7 @@ https://duckdb.org/docs/stable/clients/cli/overview
 * `duckdb -box -c "SELECT * FROM read_parquet('AB10.parquet')" // Won't truncate output`
 * `duckdb -c "SELECT * FROM read_parquet('AB10.parquet') WHERE ballot_ids != [] order by uprn; // filter and order data"`
 * `duckdb -c "SELECT * FROM read_parquet('AB10.parquet') LIMIT 10;" // read a subset of data` 
-* `duckdb -json|csv|etc -c "SELECT * FROM read_parquet('AB10.parquet')" // Output data in a different format.`
+* `duckdb -json|csv|markdown -c "SELECT * FROM read_parquet('AB10.parquet')" // Output data in a different format.`
 
 ## Other options
 
