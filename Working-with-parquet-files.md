@@ -18,6 +18,10 @@ https://duckdb.org/docs/stable/clients/cli/overview
 * `duckdb -c "SELECT * FROM read_parquet('AB10.parquet') LIMIT 10;" // read a subset of data` 
 * `duckdb -json|csv|markdown -c "SELECT * FROM read_parquet('AB10.parquet')" // Output data in a different format.`
 
+DuckDB also has an AWS S3 adaptor built-in, so, when authenticated, you can:
+
+`duckdb -c "SELECT * FROM 's3://dc-data-baker-results-bucket/current_elections_parquet/AB10.parquet';"`
+
 ## Other options
 
 * [Tad](https://www.tadviewer.com/) - Desktop viewer. Seems to work great, except when it doesn't - I haven't discerned the pattern, but get some random crashes/failures. I use this quite a bit too. It is a self explanatory gui that can be launced from the terminal with `tad myfile.parquet`. 
