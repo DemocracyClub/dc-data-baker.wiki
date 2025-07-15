@@ -1,0 +1,24 @@
+## Other options
+
+* [Tad](https://www.tadviewer.com/) - Desktop viewer. Seems to work great. I use this quite a bit too. 
+* [tabiew](https://github.com/shshemi/tabiew/) - TUI viewer. I haven't had much success with this, but am keeping an eye on it as it seems to be in active development.
+
+
+## Intro
+
+duckdb can do loads of clever things. I've been using it simply as a way of looking at parquet files in a terminal.
+
+If you want to manipulate or join data then you actually want to start a session, which will drop you into a sqlite/psql like environment. I'm not going to explain that because you're probably doing something specific I won't have thought of. Best read the docs. 
+
+If you want a few tips on just looking at parquet files in your terminal read on. 
+
+## Docs and Install
+
+https://duckdb.org/docs/stable/clients/cli/overview
+
+## Some simple commands to look at parquet files
+
+* `duckdb -c "SELECT * FROM read_parquet('AB10.parquet')" // Will truncate output`
+* `duckdb -box -c "SELECT * FROM read_parquet('AB10.parquet')" // Won't truncate output`
+* `duckdb -c "SELECT * FROM read_parquet('AB10.parquet') WHERE ballot_ids != [] order by uprn; // filter and order data"`
+* `duckdb -c "SELECT * FROM read_parquet('AB10.parquet') LIMIT 10;" // read a subset of data` 
