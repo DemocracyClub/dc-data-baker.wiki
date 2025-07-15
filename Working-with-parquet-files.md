@@ -22,6 +22,10 @@ DuckDB also has an AWS S3 adaptor built-in, so, when authenticated, you can:
 
 `duckdb -c "SELECT * FROM 's3://dc-data-baker-results-bucket/current_elections_parquet/AB10.parquet';"`
 
+## Web interface
+
+`duckdb -ui` will open a notebook at a web interface that lets you run queries in a web browser. 
+
 ## Other options
 
 * [Tad](https://www.tadviewer.com/) - Desktop viewer. Seems to work great, except when it doesn't - I haven't discerned the pattern, but get some random crashes/failures. I use this quite a bit too. It is a self explanatory gui that can be launced from the terminal with `tad myfile.parquet`. 
