@@ -26,3 +26,4 @@ DuckDB also has an AWS S3 adaptor built-in, so, when authenticated, you can:
 
 * [Tad](https://www.tadviewer.com/) - Desktop viewer. Seems to work great, except when it doesn't - I haven't discerned the pattern, but get some random crashes/failures. I use this quite a bit too. It is a self explanatory gui that can be launced from the terminal with `tad myfile.parquet`. 
 * [tabiew](https://github.com/shshemi/tabiew/) - TUI viewer. I haven't had much success with this, but am keeping an eye on it as it seems to be in active development.
+* [DBeaver](https://dbeaver.io/) - general database GUI with Parquet file support
